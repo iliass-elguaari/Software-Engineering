@@ -49,7 +49,7 @@ A chat app:
 Netflix streams the video but your phone decodes and plays it, and the app is pretty big. Thin or fat client? Why?
 (answer: closer to fat, the device does real work like decoding and the UI, the server mostly sends data)
 
-## my pages
+## my handwritten pages
 ![Frameworks and client-server](pages/frameworks-and-client-server.jpg)
 ![Server lifecycle](pages/server-lifecycle.jpg)
 ![Thin vs fat client and TCP/IP](pages/thin-fat-client-and-tcp-ip.jpg)

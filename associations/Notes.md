@@ -47,6 +47,6 @@ The diamond always goes on the side of the **whole**.
 A `Car` has 4 `Wheel`s, but wheels get swapped between cars at the garage. Composition or aggregation?
 (answer: aggregation, the wheels exist on their own and move between cars)
 
-## my pages
+## my handwritten pages
 ![Composition vs aggregation](pages/composition-vs-aggregation.jpg)
 ![Reflexive and association class](pages/reflexive-and-association-class.jpg)

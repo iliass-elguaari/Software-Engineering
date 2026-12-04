@@ -49,7 +49,7 @@ class Circle extends Shape {
 `Animal a = new Cat(); a.makeSound();` and Cat overrides makeSound. Which version runs and why?
 (answer: Cat's, because of dynamic binding, Java uses the real object)
 
-## my pages
+## my handwritten pages
 ![Classes and objects](pages/classes-and-objects.jpg)
 ![Polymorphism and inheritance](pages/polymorphism-and-inheritance.jpg)
 ![Abstract classes and interfaces](pages/abstract-classes-and-interfaces.jpg)

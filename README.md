@@ -1,7 +1,11 @@
 # Software-Engineering
 My notes on software engineering and design: requirements, UML diagrams, design patterns and architecture, with examples.
 
-I find this subject harder than the others, so every topic is written the way I'd explain it to myself: the idea in plain words, a small example, and a quick question to check I actually get it. The photos are my own handwritten pages.
+**Handwritten by me.** I take all my notes by hand in GoodNotes. Every photo in this repo is a page from my own notebook. Every topic ends with a "my handwritten pages" section showing the pages it was typed up from. Here's one of my pages (the Adapter and Facade design patterns, [notes](design-patterns/Notes.md)):
+
+<img src="design-patterns/pages/adapter-and-facade.jpg" alt="One of my handwritten pages: the Adapter and Facade design patterns" width="420">
+
+I find this subject harder than the others, so every topic is written the way I'd explain it to myself: the idea in plain words, a small example, and a quick question to check I actually get it.
 
 ## Concepts learned
 | Topic | What it covers |

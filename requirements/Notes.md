@@ -43,6 +43,6 @@ An online bookstore:
 "Passwords must be stored encrypted." Which type?
 (answer: quality, it's a constraint on how well (securely) the system does its job, not a new feature)
 
-## my pages
+## my handwritten pages
 ![Domain analysis](pages/domain-analysis.jpg)
 ![Types of requirements](pages/types-of-requirements.jpg)

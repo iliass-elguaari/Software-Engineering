@@ -35,5 +35,5 @@ A use case is usually also written as steps:
 In a library system, is "Librarian" an actor or a use case? What about "Return book"?
 (answer: Librarian is an actor (a role), Return book is a use case (a goal))
 
-## my page
+## my handwritten page
 ![ATM use case](pages/atm-use-case.jpg)

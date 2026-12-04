@@ -33,5 +33,5 @@ name = "Alice"     ———————  accountId = 123
 In a class diagram you have `Student 0..* —— 1..* Course`. Can an object diagram show one student with zero courses?
 (answer: no, every student must have at least 1 course, so that snapshot would break the rule)
 
-## my page
+## my handwritten page
 ![Object diagram](pages/object-diagram.jpg)

@@ -50,7 +50,7 @@ Read it from one class, looking at the number on the *other* end:
 Teacher —— Course. A teacher teaches 1 to 3 courses, each course has exactly one teacher. What multiplicities go at each end?
 (answer: `1` next to Teacher, `1..3` next to Course)
 
-## my pages
+## my handwritten pages
 ![Class diagram basics](pages/class-diagram-basics.jpg)
 ![Zoo example](pages/zoo-example.jpg)
 ![Multiplicity examples](pages/multiplicity-examples.jpg)

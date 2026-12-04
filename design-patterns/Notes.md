@@ -411,7 +411,7 @@ A library has 5 copies of the same book. What's the abstraction and what's the o
 
 ---
 
-## my pages
+## my handwritten pages
 ![Singleton](pages/singleton.jpg)
 ![Observer and Delegation](pages/observer-and-delegation.jpg)
 ![Adapter and Facade](pages/adapter-and-facade.jpg)

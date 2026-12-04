@@ -46,7 +46,7 @@ A food delivery app:
 A company asks you to make their old app work with a new payment provider, no new features. Which type of project is that?
 (answer: adaptive)
 
-## my pages
+## my handwritten pages
 ![Definition and stakeholders](pages/definition-and-stakeholders.jpg)
 ![Quality and project types](pages/quality-and-project-types.jpg)
 ![Software is different](pages/software-is-different.jpg)
