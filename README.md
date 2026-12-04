@@ -14,4 +14,4 @@ I find this subject harder than the others, so every topic is written the way I'
 | [UML Class Diagrams](uml-class-diagrams/Notes.md) | class boxes, visibility, generalization, multiplicity |
 | [Aggregation, Composition and Special Associations](associations/Notes.md) | composition vs aggregation (with code), reflexive associations, association classes |
 | [Object Diagrams](object-diagrams/Notes.md) | snapshots of real objects vs the class blueprint |
-| [Software Design Patterns](design-patterns/Notes.md) | singleton (one instance, getInstance, thread safe), observer (subscribe, notify, update) |
+| [Software Design Patterns](design-patterns/Notes.md) | singleton, factory, adapter, facade, proxy, observer, delegation, immutable, read-only, abstraction-occurrence |
